@@ -18,12 +18,12 @@
       "detail": "Octubre de 2026",
       "href": "externo.html",
       "previo": {
-        "id": "trade_balance",
         "file": "ar",
         "label": "Saldo anterior",
-        "prefix": "USD ",
-        "suffix": " M",
+        "id": "trade_balance",
         "t": "level",
+        "suffix": " M",
+        "prefix": "USD ",
         "decimals": 0
       },
       "impact": "alto",
@@ -39,12 +39,12 @@
       "detail": "Septiembre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "emae",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -125,11 +125,11 @@
       "detail": "Reunión del FOMC del 8 y 9 de diciembre",
       "href": "eeuu-tasas.html",
       "previo": {
-        "id": "fedfunds",
         "file": "us",
         "label": "Tasa actual",
-        "suffix": "%",
+        "id": "fedfunds",
         "t": "level",
+        "suffix": "%",
         "decimals": 2
       },
       "impact": "alto",
@@ -145,12 +145,12 @@
       "detail": "Octubre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipi",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "medio",
@@ -223,11 +223,11 @@
       "detail": "Noviembre de 2026 · también canastas básicas",
       "href": "precios.html",
       "previo": {
-        "id": "ipc",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipc",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -255,11 +255,11 @@
       "detail": "Octubre de 2026",
       "href": "empleo.html",
       "previo": {
-        "id": "wages",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "wages",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "medio",
@@ -275,12 +275,12 @@
       "detail": "Informe de avance del tercer trimestre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "gdp_level",
         "file": "ar",
         "label": "Anterior (i.a.)",
-        "suffix": "%",
+        "id": "gdp_level",
         "t": "yoy",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -347,12 +347,12 @@
       "detail": "Noviembre de 2026",
       "href": "externo.html",
       "previo": {
-        "id": "trade_balance",
         "file": "ar",
         "label": "Saldo anterior",
-        "prefix": "USD ",
-        "suffix": " M",
+        "id": "trade_balance",
         "t": "level",
+        "suffix": " M",
+        "prefix": "USD ",
         "decimals": 0
       },
       "impact": "alto",
@@ -368,11 +368,11 @@
       "detail": "Desempleo del tercer trimestre de 2026",
       "href": "empleo.html",
       "previo": {
-        "id": "unemp",
         "file": "ar",
         "label": "Anterior",
-        "suffix": "%",
+        "id": "unemp",
         "t": "level",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -388,12 +388,12 @@
       "detail": "Octubre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "emae",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -479,12 +479,12 @@
       "detail": "Noviembre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipi",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "medio",
@@ -500,11 +500,11 @@
       "detail": "Diciembre de 2026 · también canastas básicas",
       "href": "precios.html",
       "previo": {
-        "id": "ipc",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipc",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -545,11 +545,11 @@
       "detail": "Noviembre de 2026",
       "href": "empleo.html",
       "previo": {
-        "id": "wages",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "wages",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "medio",
@@ -565,12 +565,12 @@
       "detail": "Diciembre de 2026",
       "href": "externo.html",
       "previo": {
-        "id": "trade_balance",
         "file": "ar",
         "label": "Saldo anterior",
-        "prefix": "USD ",
-        "suffix": " M",
+        "id": "trade_balance",
         "t": "level",
+        "suffix": " M",
+        "prefix": "USD ",
         "decimals": 0
       },
       "impact": "alto",
@@ -586,12 +586,12 @@
       "detail": "Noviembre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "emae",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -620,11 +620,11 @@
       "detail": "Reunión del FOMC del 26 y 27 de enero",
       "href": "eeuu-tasas.html",
       "previo": {
-        "id": "fedfunds",
         "file": "us",
         "label": "Tasa actual",
-        "suffix": "%",
+        "id": "fedfunds",
         "t": "level",
+        "suffix": "%",
         "decimals": 2
       },
       "impact": "alto",
@@ -665,12 +665,12 @@
       "detail": "Diciembre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipi",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "medio",
@@ -686,11 +686,11 @@
       "detail": "Enero de 2027 · también canastas básicas",
       "href": "precios.html",
       "previo": {
-        "id": "ipc",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipc",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -731,11 +731,11 @@
       "detail": "Diciembre de 2026",
       "href": "empleo.html",
       "previo": {
-        "id": "wages",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "wages",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "medio",
@@ -751,12 +751,12 @@
       "detail": "Enero de 2027",
       "href": "externo.html",
       "previo": {
-        "id": "trade_balance",
         "file": "ar",
         "label": "Saldo anterior",
-        "prefix": "USD ",
-        "suffix": " M",
+        "id": "trade_balance",
         "t": "level",
+        "suffix": " M",
+        "prefix": "USD ",
         "decimals": 0
       },
       "impact": "alto",
@@ -772,12 +772,12 @@
       "detail": "Diciembre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "emae",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -793,12 +793,12 @@
       "detail": "Enero de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipi",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "medio",
@@ -827,11 +827,11 @@
       "detail": "Febrero de 2027 · también canastas básicas",
       "href": "precios.html",
       "previo": {
-        "id": "ipc",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipc",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -859,11 +859,11 @@
       "detail": "Enero de 2027",
       "href": "empleo.html",
       "previo": {
-        "id": "wages",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "wages",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "medio",
@@ -892,11 +892,11 @@
       "detail": "Reunión del FOMC del 16 y 17 de marzo",
       "href": "eeuu-tasas.html",
       "previo": {
-        "id": "fedfunds",
         "file": "us",
         "label": "Tasa actual",
-        "suffix": "%",
+        "id": "fedfunds",
         "t": "level",
+        "suffix": "%",
         "decimals": 2
       },
       "impact": "alto",
@@ -937,11 +937,11 @@
       "detail": "Desempleo del cuarto trimestre de 2026",
       "href": "empleo.html",
       "previo": {
-        "id": "unemp",
         "file": "ar",
         "label": "Anterior",
-        "suffix": "%",
+        "id": "unemp",
         "t": "level",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -957,12 +957,12 @@
       "detail": "Informe de avance del cuarto trimestre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "gdp_level",
         "file": "ar",
         "label": "Anterior (i.a.)",
-        "suffix": "%",
+        "id": "gdp_level",
         "t": "yoy",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -978,12 +978,12 @@
       "detail": "Febrero de 2027",
       "href": "externo.html",
       "previo": {
-        "id": "trade_balance",
         "file": "ar",
         "label": "Saldo anterior",
-        "prefix": "USD ",
-        "suffix": " M",
+        "id": "trade_balance",
         "t": "level",
+        "suffix": " M",
+        "prefix": "USD ",
         "decimals": 0
       },
       "impact": "alto",
@@ -1012,12 +1012,12 @@
       "detail": "Enero de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "emae",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -1033,12 +1033,12 @@
       "detail": "Febrero de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipi",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "medio",
@@ -1067,11 +1067,11 @@
       "detail": "Marzo de 2027 · también canastas básicas",
       "href": "precios.html",
       "previo": {
-        "id": "ipc",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipc",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -1099,11 +1099,11 @@
       "detail": "Febrero de 2027",
       "href": "empleo.html",
       "previo": {
-        "id": "wages",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "wages",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "medio",
@@ -1132,12 +1132,12 @@
       "detail": "Marzo de 2027",
       "href": "externo.html",
       "previo": {
-        "id": "trade_balance",
         "file": "ar",
         "label": "Saldo anterior",
-        "prefix": "USD ",
-        "suffix": " M",
+        "id": "trade_balance",
         "t": "level",
+        "suffix": " M",
+        "prefix": "USD ",
         "decimals": 0
       },
       "impact": "alto",
@@ -1153,12 +1153,12 @@
       "detail": "Febrero de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "emae",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -1187,11 +1187,11 @@
       "detail": "Reunión del FOMC del 27 y 28 de abril",
       "href": "eeuu-tasas.html",
       "previo": {
-        "id": "fedfunds",
         "file": "us",
         "label": "Tasa actual",
-        "suffix": "%",
+        "id": "fedfunds",
         "t": "level",
+        "suffix": "%",
         "decimals": 2
       },
       "impact": "alto",
@@ -1232,12 +1232,12 @@
       "detail": "Marzo de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipi",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "medio",
@@ -1266,11 +1266,11 @@
       "detail": "Abril de 2027 · también canastas básicas",
       "href": "precios.html",
       "previo": {
-        "id": "ipc",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipc",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -1311,11 +1311,11 @@
       "detail": "Marzo de 2027",
       "href": "empleo.html",
       "previo": {
-        "id": "wages",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "wages",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "medio",
@@ -1331,12 +1331,12 @@
       "detail": "Abril de 2027",
       "href": "externo.html",
       "previo": {
-        "id": "trade_balance",
         "file": "ar",
         "label": "Saldo anterior",
-        "prefix": "USD ",
-        "suffix": " M",
+        "id": "trade_balance",
         "t": "level",
+        "suffix": " M",
+        "prefix": "USD ",
         "decimals": 0
       },
       "impact": "alto",
@@ -1352,12 +1352,12 @@
       "detail": "Marzo de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "emae",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -1373,11 +1373,11 @@
       "detail": "Reunión del FOMC del 8 y 9 de junio",
       "href": "eeuu-tasas.html",
       "previo": {
-        "id": "fedfunds",
         "file": "us",
         "label": "Tasa actual",
-        "suffix": "%",
+        "id": "fedfunds",
         "t": "level",
+        "suffix": "%",
         "decimals": 2
       },
       "impact": "alto",
@@ -1393,12 +1393,12 @@
       "detail": "Abril de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipi",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "medio",
@@ -1439,11 +1439,11 @@
       "detail": "Mayo de 2027 · también canastas básicas",
       "href": "precios.html",
       "previo": {
-        "id": "ipc",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "ipc",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -1484,11 +1484,11 @@
       "detail": "Abril de 2027",
       "href": "empleo.html",
       "previo": {
-        "id": "wages",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "wages",
         "t": "pct1",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "medio",
@@ -1504,12 +1504,12 @@
       "detail": "Mayo de 2027",
       "href": "externo.html",
       "previo": {
-        "id": "trade_balance",
         "file": "ar",
         "label": "Saldo anterior",
-        "prefix": "USD ",
-        "suffix": " M",
+        "id": "trade_balance",
         "t": "level",
+        "suffix": " M",
+        "prefix": "USD ",
         "decimals": 0
       },
       "impact": "alto",
@@ -1525,12 +1525,12 @@
       "detail": "Informe de avance del primer trimestre de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "gdp_level",
         "file": "ar",
         "label": "Anterior (i.a.)",
-        "suffix": "%",
+        "id": "gdp_level",
         "t": "yoy",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -1546,11 +1546,11 @@
       "detail": "Desempleo del primer trimestre de 2027",
       "href": "empleo.html",
       "previo": {
-        "id": "unemp",
         "file": "ar",
         "label": "Anterior",
-        "suffix": "%",
+        "id": "unemp",
         "t": "level",
+        "suffix": "%",
         "decimals": 1
       },
       "impact": "alto",
@@ -1579,12 +1579,12 @@
       "detail": "Abril de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
         "file": "ar",
         "label": "Anterior (m/m)",
-        "suffix": "%",
+        "id": "emae",
         "t": "pct1",
+        "suffix": "%",
+        "signed": true,
         "decimals": 1
       },
       "impact": "alto",
@@ -1624,11 +1624,11 @@
       "detail": "Reunión del FOMC del 27 y 28 de julio",
       "href": "eeuu-tasas.html",
       "previo": {
-        "id": "fedfunds",
         "file": "us",
         "label": "Tasa actual",
-        "suffix": "%",
+        "id": "fedfunds",
         "t": "level",
+        "suffix": "%",
         "decimals": 2
       },
       "impact": "alto",
@@ -1668,11 +1668,11 @@
       "detail": "Reunión del FOMC del 14 y 15 de septiembre",
       "href": "eeuu-tasas.html",
       "previo": {
-        "id": "fedfunds",
         "file": "us",
         "label": "Tasa actual",
-        "suffix": "%",
+        "id": "fedfunds",
         "t": "level",
+        "suffix": "%",
         "decimals": 2
       },
       "impact": "alto",
@@ -1725,11 +1725,11 @@
       "detail": "Reunión del FOMC del 26 y 27 de octubre",
       "href": "eeuu-tasas.html",
       "previo": {
-        "id": "fedfunds",
         "file": "us",
         "label": "Tasa actual",
-        "suffix": "%",
+        "id": "fedfunds",
         "t": "level",
+        "suffix": "%",
         "decimals": 2
       },
       "impact": "alto",
@@ -1782,11 +1782,11 @@
       "detail": "Reunión del FOMC del 16 y 17 de noviembre",
       "href": "eeuu-tasas.html",
       "previo": {
-        "id": "fedfunds",
         "file": "us",
         "label": "Tasa actual",
-        "suffix": "%",
+        "id": "fedfunds",
         "t": "level",
+        "suffix": "%",
         "decimals": 2
       },
       "impact": "alto",
