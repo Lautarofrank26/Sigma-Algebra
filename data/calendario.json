@@ -19,12 +19,12 @@
       "href": "externo.html",
       "previo": {
         "prefix": "USD ",
-        "id": "trade_balance",
-        "decimals": 0,
         "label": "Saldo anterior",
-        "t": "level",
+        "id": "trade_balance",
+        "suffix": " M",
         "file": "ar",
-        "suffix": " M"
+        "t": "level",
+        "decimals": 0
       },
       "impact": "alto",
       "region": "ar"
@@ -41,10 +41,10 @@
       "previo": {
         "label": "Anterior",
         "id": "unemp",
-        "decimals": 1,
-        "t": "level",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -59,13 +59,13 @@
       "detail": "Octubre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "emae",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -138,13 +138,13 @@
       "detail": "Noviembre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "ipi",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -173,10 +173,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "ipc",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -230,10 +230,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "wages",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -249,12 +249,12 @@
       "href": "externo.html",
       "previo": {
         "prefix": "USD ",
-        "id": "trade_balance",
-        "decimals": 0,
         "label": "Saldo anterior",
-        "t": "level",
+        "id": "trade_balance",
+        "suffix": " M",
         "file": "ar",
-        "suffix": " M"
+        "t": "level",
+        "decimals": 0
       },
       "impact": "alto",
       "region": "ar"
@@ -269,13 +269,13 @@
       "detail": "Noviembre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "emae",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -305,10 +305,10 @@
       "previo": {
         "label": "Tasa actual",
         "id": "fedfunds",
-        "decimals": 2,
-        "t": "level",
+        "suffix": "%",
         "file": "us",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 2
       },
       "impact": "alto",
       "region": "us"
@@ -361,13 +361,13 @@
       "detail": "Diciembre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "ipi",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -384,10 +384,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "ipc",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -441,10 +441,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "wages",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -460,12 +460,12 @@
       "href": "externo.html",
       "previo": {
         "prefix": "USD ",
-        "id": "trade_balance",
-        "decimals": 0,
         "label": "Saldo anterior",
-        "t": "level",
+        "id": "trade_balance",
+        "suffix": " M",
         "file": "ar",
-        "suffix": " M"
+        "t": "level",
+        "decimals": 0
       },
       "impact": "alto",
       "region": "ar"
@@ -480,13 +480,13 @@
       "detail": "Diciembre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "emae",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -501,13 +501,13 @@
       "detail": "Enero de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "ipi",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -549,10 +549,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "ipc",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -594,10 +594,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "wages",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -614,10 +614,10 @@
       "previo": {
         "label": "Tasa actual",
         "id": "fedfunds",
-        "decimals": 2,
-        "t": "level",
+        "suffix": "%",
         "file": "us",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 2
       },
       "impact": "alto",
       "region": "us"
@@ -657,13 +657,13 @@
       "detail": "Informe de avance del cuarto trimestre de 2026",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "gdp_level",
-        "decimals": 1,
         "label": "Anterior (i.a.)",
-        "t": "yoy",
+        "id": "gdp_level",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "yoy",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -680,10 +680,10 @@
       "previo": {
         "label": "Anterior",
         "id": "unemp",
-        "decimals": 1,
-        "t": "level",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -699,12 +699,12 @@
       "href": "externo.html",
       "previo": {
         "prefix": "USD ",
-        "id": "trade_balance",
-        "decimals": 0,
         "label": "Saldo anterior",
-        "t": "level",
+        "id": "trade_balance",
+        "suffix": " M",
         "file": "ar",
-        "suffix": " M"
+        "t": "level",
+        "decimals": 0
       },
       "impact": "alto",
       "region": "ar"
@@ -719,13 +719,13 @@
       "detail": "Enero de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "emae",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -765,13 +765,13 @@
       "detail": "Febrero de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "ipi",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -801,10 +801,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "ipc",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -845,10 +845,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "wages",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -877,12 +877,12 @@
       "href": "externo.html",
       "previo": {
         "prefix": "USD ",
-        "id": "trade_balance",
-        "decimals": 0,
         "label": "Saldo anterior",
-        "t": "level",
+        "id": "trade_balance",
+        "suffix": " M",
         "file": "ar",
-        "suffix": " M"
+        "t": "level",
+        "decimals": 0
       },
       "impact": "alto",
       "region": "ar"
@@ -897,13 +897,13 @@
       "detail": "Febrero de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "emae",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -933,10 +933,10 @@
       "previo": {
         "label": "Tasa actual",
         "id": "fedfunds",
-        "decimals": 2,
-        "t": "level",
+        "suffix": "%",
         "file": "us",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 2
       },
       "impact": "alto",
       "region": "us"
@@ -989,13 +989,13 @@
       "detail": "Marzo de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "ipi",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -1024,10 +1024,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "ipc",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -1069,10 +1069,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "wages",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -1088,12 +1088,12 @@
       "href": "externo.html",
       "previo": {
         "prefix": "USD ",
-        "id": "trade_balance",
-        "decimals": 0,
         "label": "Saldo anterior",
-        "t": "level",
+        "id": "trade_balance",
+        "suffix": " M",
         "file": "ar",
-        "suffix": " M"
+        "t": "level",
+        "decimals": 0
       },
       "impact": "alto",
       "region": "ar"
@@ -1108,13 +1108,13 @@
       "detail": "Marzo de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "emae",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -1143,10 +1143,10 @@
       "previo": {
         "label": "Tasa actual",
         "id": "fedfunds",
-        "decimals": 2,
-        "t": "level",
+        "suffix": "%",
         "file": "us",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 2
       },
       "impact": "alto",
       "region": "us"
@@ -1174,13 +1174,13 @@
       "detail": "Abril de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "ipi",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "ipi",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -1209,10 +1209,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "ipc",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -1254,10 +1254,10 @@
       "previo": {
         "label": "Anterior (m/m)",
         "id": "wages",
-        "decimals": 1,
-        "t": "pct1",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "decimals": 1
       },
       "impact": "medio",
       "region": "ar"
@@ -1272,13 +1272,13 @@
       "detail": "Informe de avance del primer trimestre de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "gdp_level",
-        "decimals": 1,
         "label": "Anterior (i.a.)",
-        "t": "yoy",
+        "id": "gdp_level",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "yoy",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -1294,12 +1294,12 @@
       "href": "externo.html",
       "previo": {
         "prefix": "USD ",
-        "id": "trade_balance",
-        "decimals": 0,
         "label": "Saldo anterior",
-        "t": "level",
+        "id": "trade_balance",
+        "suffix": " M",
         "file": "ar",
-        "suffix": " M"
+        "t": "level",
+        "decimals": 0
       },
       "impact": "alto",
       "region": "ar"
@@ -1316,10 +1316,10 @@
       "previo": {
         "label": "Anterior",
         "id": "unemp",
-        "decimals": 1,
-        "t": "level",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -1347,13 +1347,13 @@
       "detail": "Abril de 2027",
       "href": "actividad.html",
       "previo": {
-        "signed": true,
-        "id": "emae",
-        "decimals": 1,
         "label": "Anterior (m/m)",
-        "t": "pct1",
+        "id": "emae",
+        "suffix": "%",
         "file": "ar",
-        "suffix": "%"
+        "t": "pct1",
+        "signed": true,
+        "decimals": 1
       },
       "impact": "alto",
       "region": "ar"
@@ -1418,10 +1418,10 @@
       "previo": {
         "label": "Tasa actual",
         "id": "fedfunds",
-        "decimals": 2,
-        "t": "level",
+        "suffix": "%",
         "file": "us",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 2
       },
       "impact": "alto",
       "region": "us"
@@ -1486,10 +1486,10 @@
       "previo": {
         "label": "Tasa actual",
         "id": "fedfunds",
-        "decimals": 2,
-        "t": "level",
+        "suffix": "%",
         "file": "us",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 2
       },
       "impact": "alto",
       "region": "us"
@@ -1567,10 +1567,10 @@
       "previo": {
         "label": "Tasa actual",
         "id": "fedfunds",
-        "decimals": 2,
-        "t": "level",
+        "suffix": "%",
         "file": "us",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 2
       },
       "impact": "alto",
       "region": "us"
@@ -1636,10 +1636,10 @@
       "previo": {
         "label": "Tasa actual",
         "id": "fedfunds",
-        "decimals": 2,
-        "t": "level",
+        "suffix": "%",
         "file": "us",
-        "suffix": "%"
+        "t": "level",
+        "decimals": 2
       },
       "impact": "alto",
       "region": "us"
