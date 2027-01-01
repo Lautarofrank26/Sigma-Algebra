@@ -76,12 +76,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipi",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "ipi",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -109,11 +109,11 @@
       "href": "precios.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipc",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "ipc",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -167,11 +167,11 @@
       "previo": {
         "file": "ar",
         "label": "Saldo anterior",
-        "t": "level",
+        "suffix": " M",
         "id": "trade_balance",
         "prefix": "USD ",
         "decimals": 0,
-        "suffix": " M"
+        "t": "level"
       },
       "impact": "alto",
       "region": "ar"
@@ -187,11 +187,11 @@
       "href": "empleo.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "wages",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "wages",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -207,12 +207,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "emae",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "emae",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -241,11 +241,11 @@
       "href": "eeuu-tasas.html",
       "previo": {
         "file": "us",
-        "t": "level",
-        "id": "fedfunds",
         "label": "Tasa actual",
+        "suffix": "%",
+        "id": "fedfunds",
         "decimals": 2,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "us"
@@ -299,12 +299,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipi",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "ipi",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -320,11 +320,11 @@
       "href": "precios.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipc",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "ipc",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -377,11 +377,11 @@
       "href": "empleo.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "wages",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "wages",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -398,11 +398,11 @@
       "previo": {
         "file": "ar",
         "label": "Saldo anterior",
-        "t": "level",
+        "suffix": " M",
         "id": "trade_balance",
         "prefix": "USD ",
         "decimals": 0,
-        "suffix": " M"
+        "t": "level"
       },
       "impact": "alto",
       "region": "ar"
@@ -418,12 +418,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "emae",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "emae",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -452,12 +452,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipi",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "ipi",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -485,11 +485,11 @@
       "href": "precios.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipc",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "ipc",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -517,11 +517,11 @@
       "href": "empleo.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "wages",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "wages",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -550,11 +550,11 @@
       "href": "eeuu-tasas.html",
       "previo": {
         "file": "us",
-        "t": "level",
-        "id": "fedfunds",
         "label": "Tasa actual",
+        "suffix": "%",
+        "id": "fedfunds",
         "decimals": 2,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "us"
@@ -595,11 +595,11 @@
       "href": "empleo.html",
       "previo": {
         "file": "ar",
-        "t": "level",
-        "id": "unemp",
         "label": "Anterior",
+        "suffix": "%",
+        "id": "unemp",
         "decimals": 1,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "ar"
@@ -615,12 +615,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "yoy",
-        "id": "gdp_level",
-        "signed": true,
         "label": "Anterior (i.a.)",
+        "suffix": "%",
+        "signed": true,
+        "id": "gdp_level",
         "decimals": 1,
-        "suffix": "%"
+        "t": "yoy"
       },
       "impact": "alto",
       "region": "ar"
@@ -637,11 +637,11 @@
       "previo": {
         "file": "ar",
         "label": "Saldo anterior",
-        "t": "level",
+        "suffix": " M",
         "id": "trade_balance",
         "prefix": "USD ",
         "decimals": 0,
-        "suffix": " M"
+        "t": "level"
       },
       "impact": "alto",
       "region": "ar"
@@ -670,12 +670,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "emae",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "emae",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -703,12 +703,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipi",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "ipi",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -737,11 +737,11 @@
       "href": "precios.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipc",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "ipc",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -794,11 +794,11 @@
       "href": "empleo.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "wages",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "wages",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -815,11 +815,11 @@
       "previo": {
         "file": "ar",
         "label": "Saldo anterior",
-        "t": "level",
+        "suffix": " M",
         "id": "trade_balance",
         "prefix": "USD ",
         "decimals": 0,
-        "suffix": " M"
+        "t": "level"
       },
       "impact": "alto",
       "region": "ar"
@@ -835,12 +835,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "emae",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "emae",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -869,11 +869,11 @@
       "href": "eeuu-tasas.html",
       "previo": {
         "file": "us",
-        "t": "level",
-        "id": "fedfunds",
         "label": "Tasa actual",
+        "suffix": "%",
+        "id": "fedfunds",
         "decimals": 2,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "us"
@@ -927,12 +927,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipi",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "ipi",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -960,11 +960,11 @@
       "href": "precios.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipc",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "ipc",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -1005,11 +1005,11 @@
       "href": "empleo.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "wages",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "wages",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -1026,11 +1026,11 @@
       "previo": {
         "file": "ar",
         "label": "Saldo anterior",
-        "t": "level",
+        "suffix": " M",
         "id": "trade_balance",
         "prefix": "USD ",
         "decimals": 0,
-        "suffix": " M"
+        "t": "level"
       },
       "impact": "alto",
       "region": "ar"
@@ -1046,12 +1046,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "emae",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "emae",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -1079,11 +1079,11 @@
       "href": "eeuu-tasas.html",
       "previo": {
         "file": "us",
-        "t": "level",
-        "id": "fedfunds",
         "label": "Tasa actual",
+        "suffix": "%",
+        "id": "fedfunds",
         "decimals": 2,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "us"
@@ -1099,12 +1099,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipi",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "ipi",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -1145,11 +1145,11 @@
       "href": "precios.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "ipc",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "ipc",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -1190,11 +1190,11 @@
       "href": "empleo.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "wages",
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "id": "wages",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "medio",
       "region": "ar"
@@ -1211,11 +1211,11 @@
       "previo": {
         "file": "ar",
         "label": "Saldo anterior",
-        "t": "level",
+        "suffix": " M",
         "id": "trade_balance",
         "prefix": "USD ",
         "decimals": 0,
-        "suffix": " M"
+        "t": "level"
       },
       "impact": "alto",
       "region": "ar"
@@ -1231,12 +1231,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "yoy",
-        "id": "gdp_level",
-        "signed": true,
         "label": "Anterior (i.a.)",
+        "suffix": "%",
+        "signed": true,
+        "id": "gdp_level",
         "decimals": 1,
-        "suffix": "%"
+        "t": "yoy"
       },
       "impact": "alto",
       "region": "ar"
@@ -1252,11 +1252,11 @@
       "href": "empleo.html",
       "previo": {
         "file": "ar",
-        "t": "level",
-        "id": "unemp",
         "label": "Anterior",
+        "suffix": "%",
+        "id": "unemp",
         "decimals": 1,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "ar"
@@ -1285,12 +1285,12 @@
       "href": "actividad.html",
       "previo": {
         "file": "ar",
-        "t": "pct1",
-        "id": "emae",
-        "signed": true,
         "label": "Anterior (m/m)",
+        "suffix": "%",
+        "signed": true,
+        "id": "emae",
         "decimals": 1,
-        "suffix": "%"
+        "t": "pct1"
       },
       "impact": "alto",
       "region": "ar"
@@ -1354,11 +1354,11 @@
       "href": "eeuu-tasas.html",
       "previo": {
         "file": "us",
-        "t": "level",
-        "id": "fedfunds",
         "label": "Tasa actual",
+        "suffix": "%",
+        "id": "fedfunds",
         "decimals": 2,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "us"
@@ -1422,11 +1422,11 @@
       "href": "eeuu-tasas.html",
       "previo": {
         "file": "us",
-        "t": "level",
-        "id": "fedfunds",
         "label": "Tasa actual",
+        "suffix": "%",
+        "id": "fedfunds",
         "decimals": 2,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "us"
@@ -1503,11 +1503,11 @@
       "href": "eeuu-tasas.html",
       "previo": {
         "file": "us",
-        "t": "level",
-        "id": "fedfunds",
         "label": "Tasa actual",
+        "suffix": "%",
+        "id": "fedfunds",
         "decimals": 2,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "us"
@@ -1572,11 +1572,11 @@
       "href": "eeuu-tasas.html",
       "previo": {
         "file": "us",
-        "t": "level",
-        "id": "fedfunds",
         "label": "Tasa actual",
+        "suffix": "%",
+        "id": "fedfunds",
         "decimals": 2,
-        "suffix": "%"
+        "t": "level"
       },
       "impact": "alto",
       "region": "us"
